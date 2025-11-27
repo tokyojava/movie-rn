@@ -1,0 +1,9 @@
+export const APPWRITE_PROJECT_ID = process.env.EXPO_PUBLIC_APPWRITE_PROJECT_ID || "69269fc6001a85303bbf";
+export const APPWRITE_ENDPOINT = process.env.EXPO_PUBLIC_APPWRITE_ENDPOINT || "https://sgp.cloud.appwrite.io/v1";
+export const GOOGLE_CLIENT_ID = process.env.EXPO_PUBLIC_GOOGLE_CLIENT_ID || "YOUR_DEFAULT_GOOGLE_CLIENT_ID";
+export const GOOGLE_AUTH_KEY = process.env.EXPO_PUBLIC_GOOGLE_AUTH_KEY || "YOUR_DEFAULT_GOOGLE_AUTH_KEY";
+export const DB_ID = process.env.EXPO_PUBLIC_DB_ID!;
+export const TABLE_AGENTS_ID = "agents";
+export const TABLE_GALLERIES_ID = "galleries";
+export const TABLE_REVIEWS_ID = "reviews";
+export const TABLE_PROPERTIES_ID = "properties";

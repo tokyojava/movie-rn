@@ -1,3 +1,4 @@
+import { GlobalProvider } from '@/lib /global-provider';
 import { useFonts } from 'expo-font';
 import { Stack } from "expo-router";
 import { useEffect } from 'react';
@@ -22,9 +23,11 @@ export default function RootLayout() {
   }, [fontsLoaded]);
 
   if (!fontsLoaded) {
-    return <View style={{flex: 1, justifyContent: 'center', alignItems: 'center'}}>
+    return <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
       <Text>Loading..123123123123.</Text>
     </View>; // or a loading spinner
   }
-  return <Stack  screenOptions={{headerShown: false}}/>;
+  return <GlobalProvider>
+    <Stack screenOptions={{ headerShown: false }} />
+  </GlobalProvider>;
 }

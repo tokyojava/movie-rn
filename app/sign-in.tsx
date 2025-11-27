@@ -1,12 +1,18 @@
 import icons from "@/constants/icons";
 import images from "@/constants/images";
+import { login } from "@/lib /appwrite";
 import { useCallback } from "react";
 import { Image, ScrollView, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function SignInPage() {
-  const handleLogin = useCallback(() => {
-
+  const handleLogin = useCallback(async () => {
+    const result = await login();
+    if (result) {
+      console.log("Login successful:", result);
+    } else {
+      console.log("Login failed");
+    }
   }, []);
   return (
     <SafeAreaView className="bg-white h-full">
